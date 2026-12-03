@@ -421,6 +421,10 @@ img {
     background: linear-gradient(90deg, var(--gold), var(--green));
 }
 
+.product-card--benchmark::before {
+    background: linear-gradient(90deg, var(--purple), var(--green));
+}
+
 .product-card:hover {
     background: var(--card-hover);
     border-color: var(--border-hover);
@@ -467,6 +471,11 @@ img {
 .product-card--aim .product-icon {
     background: rgba(212, 168, 67, 0.12);
     color: var(--gold);
+}
+
+.product-card--benchmark .product-icon {
+    background: rgba(91, 45, 142, 0.12);
+    color: var(--gold-light);
 }
 
 .product-logo {
