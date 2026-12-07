@@ -31,6 +31,11 @@
       "statusCode": 301
     },
     {
+      "route": "/krewebenchmark",
+      "redirect": "/krewebenchmark/",
+      "statusCode": 301
+    },
+    {
       "route": "/app/kreweconnect",
       "redirect": "/app/kreweconnect/",
       "statusCode": 301
@@ -52,6 +57,7 @@
       "/krewegovernance/*",
       "/kreweworks/*",
       "/kreweaim/*",
+      "/krewebenchmark/*",
       "/css/*",
       "/js/*"
     ]
