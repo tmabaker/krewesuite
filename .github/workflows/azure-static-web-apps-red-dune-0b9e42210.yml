@@ -42,7 +42,7 @@ jobs:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
         with:
           repository: tmabaker/kreweconnect
-          ref: 97192e43ac2a78b4f094c1caac6a8b30048104ef # kreweconnect main @ 2026-12-07 (KreweBenchmark, #91)
+          ref: a58f4a10295b91ba1f447a3787e459d3d5d5e946 # kreweconnect main @ 2026-12-12 (module request notices + KreweBenchmark equipment switch, #93)
           path: .kreweconnect
 
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
